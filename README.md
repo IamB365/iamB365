@@ -66,7 +66,6 @@ Exploring GenAI, AI agents, enterprise AI use cases, and governance.
 
 *Building the bridge between business understanding, data engineering, and intelligent technology solutions.*
 
-⭐ Thanks for visiting my GitHub profile!
 
 [github]: https://github.com/iamb365
 [github-projects]: https://github.com/iamB365?tab=repositories
