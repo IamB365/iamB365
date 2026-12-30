@@ -31,7 +31,7 @@ I'm passionate about building reliable data foundations and exploring how AI can
 | Cloud & DevOps | Microsoft Azure, Azure DevOps, Git |
 | Business Intelligence | Power BI, DAX, Power Query |
 | Architecture | Lakehouse, Medallion Architecture |
-| AI | Generative AI, Agentic AI, AI Governance |
+| AI | Generative AI, Agentic AI, AI Governance, Claude Code, M365 Copilot agents |
 
 ## 📂 Featured Projects
 
