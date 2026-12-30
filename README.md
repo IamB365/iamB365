@@ -16,7 +16,7 @@ I'm passionate about building reliable data foundations and exploring how AI can
 
 ## 🚀 About Me
 
-- Enterprise reporting, semantic models, and business mation and engineering using Python, PySpark, and SQL.
+- Enterprise reporting, semantic models, and engineering using Python, PySpark, and SQL.
 - Modern Lakehouse architecture and Databricks.
 - Data governance, data quality, and enterprise data management.
 - Exploring Generative AI, Agentic AI, and practical AI applications.
